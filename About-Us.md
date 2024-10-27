@@ -1,5 +1,3 @@
-# About Us
-
 **In It's Entirety** is a channel dedicated to exploring the complex narratives that shape our world. Our vision is to connect diverse topics—geopolitics, science, technology, history, nature, economics, culture, business, sports, and space—through engaging content that inspires curiosity and learning.
 
 We aim to uncover the interconnectedness of these fields, helping our audience to see the world as a unified whole. Our content is designed for everyone, from casual learners to experts, and we encourage dialogue and exploration across our community.
