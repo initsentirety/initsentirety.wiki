@@ -30,4 +30,4 @@ We invite you to dive deep into our content, engage with our community, and cont
 - [Contributing](https://github.com/initsentirety/initsentirety/wiki/Contributing)
 - [Community](https://github.com/initsentirety/initsentirety/wiki/Community)
 - [FAQs](https://github.com/initsentirety/initsentirety/wiki/FAQs)
-- [Contact](#contact)
+- [Contact Us](https://github.com/initsentirety/initsentirety/wiki/Contact-Us)
