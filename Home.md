@@ -24,7 +24,7 @@ Welcome to the **In It's Entirety** wiki! This is your ultimate resource for exp
 We invite you to dive deep into our content, engage with our community, and contribute to our ongoing exploration of the world around us. Together, let’s uncover the stories that shape our understanding of our interconnected world!
 
 ### Table of Contents
-- [About Us](#about-us)
+- [About Us](#About-Us)
 - [Repository Highlights](#repository-highlights)
 - [Current Projects](#current-projects)
 - [Contributing](#contributing)
