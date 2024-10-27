@@ -18,7 +18,7 @@ Connect with us on our social media platforms for updates, discussions, and comm
 
 ## Community Support
 If you have suggestions for topics, projects, or improvements, please feel free to reach out through:
-- **GitHub Issues**: [Report an Issue](https://github.com/your-repo/issues)
+- **GitHub Issues**: [Report an Issue](https://github.com/initsentirety/initsentirety/issues)
 - **Discord**: Engage in discussions with our community.
 
 ## Feedback
