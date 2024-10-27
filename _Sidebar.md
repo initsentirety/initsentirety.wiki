@@ -1,6 +1,7 @@
-## 📚 In It's Entirety Wiki
+## 🌍 In It's Entirety Wiki
 
-### Navigation
+---
+
 - [Home](#)  
   Explore the Homepage of In It's Entirety.
   
