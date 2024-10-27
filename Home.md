@@ -27,7 +27,7 @@ We invite you to dive deep into our content, engage with our community, and cont
 - [About Us](https://github.com/initsentirety/initsentirety/wiki/About-Us)
 - [Repository Highlights](https://github.com/initsentirety/initsentirety/wiki/Repository-Highlights)
 - [Current Projects](https://github.com/initsentirety/initsentirety/wiki/Current-Projects)
-- [Contributing](#contributing)
+- [Contributing](https://github.com/initsentirety/initsentirety/wiki/Contributing)
 - [Community](#community)
 - [FAQs](#faqs)
 - [Contact](#contact)
