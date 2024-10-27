@@ -1,3 +1,5 @@
+### Essential Repositories
+
 Explore our essential repositories that support our mission at **In It's Entirety**:
 
 - **`content-scripts` 📜**  
